@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="小青天的个人主页">
+    <title>小青天 · 个人主页</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+<!-- ==============================
+     顶部导航（滚动到首屏底部后自动出现）
+     ============================== -->
+<nav id="navbar">
+    <div class="nav-inner">
+        <span class="nav-logo">小青天</span>
+        <div class="nav-links">
+            <a href="#about">关于</a>
+            <a href="#works">作品</a>
+            <a href="#journey">经历</a>
+            <a href="#hobbies">爱好</a>
+            <a href="#contact">联系</a>
+        </div>
+    </div>
+</nav>
+
+<!-- ==============================
+     第一屏：开场（全屏）
+     背景动画由 js/particles.js 驱动
+     ============================== -->
+<section id="hero">
+    <canvas id="hero-canvas"></canvas>
+
+    <div class="hero-content">
+        <div class="hero-tag">PERSONAL HOMEPAGE</div>
+        <h1 class="hero-title">你好，我是<span class="accent">小青天</span></h1>
+        <div class="hero-desc">
+            <p>一个热衷探索新事物的人。</p>
+            <p>我喜欢折腾各种实用又高效的工具，也爱自己动手开发一些小玩意儿。</p>
+            <p>比起把事情交出去，我更享受弄懂它"为什么这样运作"。</p>
+            <p>我相信技术最大的意义，是去解决真实世界里那些真实的问题。</p>
+        </div>
+    </div>
+
+    <!-- 向下滚动提示箭头 -->
+    <div class="scroll-hint" id="scroll-hint">
+        <span class="scroll-text">向下探索</span>
+        <div class="scroll-arrow">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 5v14M5 12l7 7 7-7"/>
+            </svg>
+        </div>
+    </div>
+</section>
+
+<!-- ==============================
+     第二屏：关于我
+     ============================== -->
+<section id="about" class="section">
+    <div class="container">
+        <h2 class="section-title">关于我</h2>
+        <div class="about-content">
+            <p>起点是电气工程，现在做 AI 数据训练相关的工作。骨子里一直爱"把东西拆开、弄明白它怎么运作"——从机械，一路走到了 AI。</p>
+            <p>我擅长把混乱、靠人的事，整理成有规则、可复制的系统。</p>
+        </div>
+    </div>
+</section>
+
+<!-- ==============================
+     第三屏：我的作品
+     ============================== -->
+<section id="works" class="section">
+    <div class="container">
+        <h2 class="section-title">我的作品</h2>
+        <div class="works-grid">
+
+            <!-- ── 作品一：竞赛项目 ── -->
+            <div class="work-card">
+                <div class="work-badge">全国二等奖</div>
+                <h3>混凝土智能输送记录系统</h3>
+                <p class="work-meta">2022"西门子杯"中国智能制造挑战赛</p>
+                <p class="work-desc">
+                    基于单片机开发，解决工地上混凝土型号易被搞混的安全痛点：
+                    扫二维码 → 语音播报型号和身份 → 触摸屏显示 → 确认后带时间戳存入存储卡。
+                    把易出错的人工交接，变成"扫码—播报—确认—留痕"的标准流程。
+                </p>
+
+                <!-- 图片区域 ──────────────────────────────────
+                     后续把实物照片放到 images/works/ 目录下
+                     然后把下面的 img-placeholder 换成：
+                     <img src="images/works/concrete-device.jpg" alt="实物图">
+                     ────────────────────────────────────────── -->
+                <div class="work-images">
+                    <div class="img-placeholder">
+                        <span>📷</span>
+                        <p>实物图</p>
+                        <small>images/works/concrete-device.jpg</small>
+                    </div>
+                    <div class="img-placeholder">
+                        <span>🏆</span>
+                        <p>获奖证书</p>
+                        <small>images/works/concrete-award.jpg</small>
+                    </div>
+                </div>
+
+                <div class="work-tags">
+                    <span class="tag">单片机</span>
+                    <span class="tag">智能制造</span>
+                    <span class="tag">嵌入式</span>
+                </div>
+            </div>
+
+            <!-- ── 作品二：工作实践 ── -->
+            <div class="work-card">
+                <h3>Dify 数据清洗工作流</h3>
+                <p class="work-meta">工作实践</p>
+                <p class="work-desc">
+                    在工作中用 Dify 搭建数据清洗脚本，实现数据的批量化前期处理，
+                    大幅提升数据训练效率。
+                </p>
+                <div class="work-tags">
+                    <span class="tag">Dify</span>
+                    <span class="tag">AI 工程</span>
+                    <span class="tag">数据处理</span>
+                </div>
+            </div>
+
+            <!-- ── 作品三：AI 探索 ── -->
+            <div class="work-card">
+                <h3>AI 探索</h3>
+                <p class="work-meta">持续研究中</p>
+                <p class="work-desc">
+                    研究 GEO 技术，会拆解 AI 漫剧、AI 视频来学习其中的制作逻辑和工作流。
+                </p>
+                <div class="work-tags">
+                    <span class="tag">GEO</span>
+                    <span class="tag">AI 视频</span>
+                    <span class="tag">逆向学习</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ==============================
+     第四屏：我走过的路
+     点击卡片标题可展开完整内容
+     ============================== -->
+<section id="journey" class="section">
+    <div class="container">
+        <h2 class="section-title">我走过的路</h2>
+        <div class="journey-list">
+
+            <!-- ── 经历一：汽修（重点章节）── -->
+            <div class="journey-card featured">
+                <div class="journey-header" onclick="toggleJourney(this)">
+                    <div class="journey-title-group">
+                        <h3>汽修岁月</h3>
+                        <span class="journey-tag">重点章节</span>
+                    </div>
+                    <div class="journey-toggle">+</div>
+                </div>
+                <!-- 摘要：始终可见 -->
+                <div class="journey-preview">
+                    从汽车保养做起，到拆发动机、变速箱，钻研整车构造，还体验过钣金喷漆。
+                    从那时养成了"把东西拆开弄明白"的习惯，这习惯一路跟着我从机械走到 AI。
+                </div>
+                <!-- 完整内容：点击后展开 -->
+                <div class="journey-full">
+                  <div class="journey-full-inner">
+                    <p>从汽车保养做起，到拆发动机、变速箱，钻研整车构造，还体验过钣金喷漆，跟师傅修过老火车和大货车。</p>
+                    <p>从那时养成了"把东西拆开弄明白"的习惯，这习惯一路跟着我从机械走到 AI。</p>
+
+                    <!-- 照片占位 ──────────────────────────────
+                         后续换成：
+                         <img src="images/journey/auto-1.jpg" alt="汽修照片">
+                         ──────────────────────────────────── -->
+                    <div class="journey-photos">
+                        <div class="img-placeholder small">
+                            <span>📷</span>
+                            <p>汽修照片</p>
+                            <small>images/journey/auto-1.jpg</small>
+                        </div>
+                        <div class="img-placeholder small">
+                            <span>📷</span>
+                            <p>汽修照片</p>
+                            <small>images/journey/auto-2.jpg</small>
+                        </div>
+                    </div>
+                  </div>
+                </div>
+            </div>
+
+            <!-- ── 经历二：火锅店 ── -->
+            <div class="journey-card">
+                <div class="journey-header" onclick="toggleJourney(this)">
+                    <div class="journey-title-group">
+                        <h3>火锅店打工</h3>
+                    </div>
+                    <div class="journey-toggle">+</div>
+                </div>
+                <div class="journey-preview">
+                    两班倒，从备料到收台都干过，曾一口气做到天亮、看着日出收拾最后一桌。
+                    在这儿悟到：把复杂的事拆成清晰可复制的规则，谁来做结果都一样。
+                </div>
+                <div class="journey-full">
+                  <div class="journey-full-inner">
+                    <p>两班倒，从备料到收台都干过，曾一口气做到天亮、看着日出收拾最后一桌。</p>
+                    <p>在这儿悟到：把复杂的事拆成清晰可复制的规则，谁来做结果都一样。</p>
+                    <div class="journey-photos">
+                        <div class="img-placeholder small">
+                            <span>📷</span>
+                            <p>火锅店照片</p>
+                            <small>images/journey/hotpot-1.jpg</small>
+                        </div>
+                    </div>
+                  </div>
+                </div>
+            </div>
+
+            <!-- ── 经历三：婚礼统筹 ── -->
+            <div class="journey-card">
+                <div class="journey-header" onclick="toggleJourney(this)">
+                    <div class="journey-title-group">
+                        <h3>婚礼布置与现场统筹</h3>
+                    </div>
+                    <div class="journey-toggle">+</div>
+                </div>
+                <div class="journey-preview">
+                    节假日做过婚礼布置和现场统筹，见证过很多场婚礼。
+                </div>
+                <div class="journey-full">
+                  <div class="journey-full-inner">
+                    <p>节假日做过婚礼布置和现场统筹，见证过很多场婚礼。</p>
+                    <div class="journey-photos">
+                        <div class="img-placeholder small">
+                            <span>📷</span>
+                            <p>婚礼现场</p>
+                            <small>images/journey/wedding-1.jpg</small>
+                        </div>
+                    </div>
+                  </div>
+                </div>
+            </div>
+
+            <!-- ── 经历四：其他兼职 ── -->
+            <div class="journey-card">
+                <div class="journey-header" onclick="toggleJourney(this)">
+                    <div class="journey-title-group">
+                        <h3>路边摊 · 游乐园门票员</h3>
+                    </div>
+                    <div class="journey-toggle">+</div>
+                </div>
+                <div class="journey-preview">
+                    做过路边摊、当过游乐园夜场门票员。学会了和各种各样的人、各种真实需求打交道。
+                </div>
+                <div class="journey-full">
+                  <div class="journey-full-inner">
+                    <p>做过路边摊、当过游乐园夜场门票员。</p>
+                    <p>学会了和各种各样的人、各种真实需求打交道。</p>
+                  </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ==============================
+     第五屏：兴趣爱好
+     ============================== -->
+<section id="hobbies" class="section">
+    <div class="container">
+        <h2 class="section-title">兴趣爱好</h2>
+        <div class="hobbies-grid">
+            <div class="hobby-card">
+                <div class="hobby-icon">🎮</div>
+                <h3>单机游戏</h3>
+                <p>热爱星露谷、泰拉瑞亚、Raft、饥荒这类休闲建造游戏，偶尔也玩黑神话、艾尔登法环这种大作。</p>
+            </div>
+            <div class="hobby-card">
+                <div class="hobby-icon">🍳</div>
+                <h3>下厨</h3>
+                <p>生活中偶尔会自己复刻喜欢的菜。</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==============================
+     第六屏：AI 助手（占位，功能待接入）
+     ============================== -->
+<section id="ai-assistant" class="section">
+    <div class="container">
+        <div class="ai-box">
+            <div class="ai-icon">✦</div>
+            <h2>AI 助手</h2>
+            <p class="ai-sub">即将上线</p>
+            <p class="ai-desc">你可以在这里和我的 AI 助手对话，了解更多关于我的信息。</p>
+            <!-- disabled：样式好看但暂不可点击，后续接入 API 后去掉 disabled -->
+            <button class="ai-btn" disabled>即将上线 · 敬请期待</button>
+        </div>
+    </div>
+</section>
+
+<!-- ==============================
+     第七屏：联系方式
+     请把下面的占位内容替换成你的真实信息
+     ============================== -->
+<section id="contact" class="section">
+    <div class="container">
+        <h2 class="section-title">联系我</h2>
+        <div class="contact-wrap">
+            <p class="contact-lead">欢迎交流合作，有任何想法都可以联系我。</p>
+            <div class="contact-items">
+
+                <!-- 把邮箱地址替换成你的真实邮箱 -->
+                <div class="contact-item">
+                    <span class="ci-icon">📧</span>
+                    <span>你的邮箱@example.com</span>
+                </div>
+
+                <!-- 需要添加更多联系方式时，复制上面一整个 contact-item 修改即可 -->
+                <!-- 例如：微信、GitHub、Twitter 等 -->
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 页脚 -->
+<footer>
+    <p>© 2024 小青天 · 用代码记录生活</p>
+</footer>
+
+<!-- JavaScript：先加载粒子动画，再加载交互逻辑 -->
+<script src="js/particles.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
